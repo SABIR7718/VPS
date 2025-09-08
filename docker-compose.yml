@@ -1,0 +1,10 @@
+version: "3.8"
+services:
+  my-ttyd:
+    image: my-ttyd-image:latest  # build your Dockerfile first
+    container_name: my-ttyd
+    hostname: myttyd
+    ports:
+      - "8989:8080"
+    stdin_open: true
+    tty: true
